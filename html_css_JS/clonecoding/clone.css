@@ -1,0 +1,195 @@
+.top{
+    height: 48px;
+    font-size: 14px;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+}
+.logo{
+    margin-top: auto;
+    max-height: 290px;
+}
+.logoblock{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 179px;
+    min-height: 92px;
+}
+.info{
+    padding: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 15px;
+    margin-right: 5px;
+}
+.store{
+    padding: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.topright{
+    margin-left: auto;
+}
+.right{
+    display: flex;
+    padding: 0px 4px 0px 32px;
+    align-items: center;
+}
+.gmail{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.image{
+    padding-right: 15px;
+}
+.lab{
+    padding: 4px 4px 4px 0;
+}
+.menu{
+    padding : 4px 4px 4px 4px;
+}
+.search1{
+    height: 120px;
+    padding: 20px;
+}
+.search2{
+    height: 142px;
+}
+.search3{
+    margin: auto;
+    padding: 6px 0px 0px;
+    height: 142px;
+    max-width: 584px;
+}
+.searchbox{
+    display: flex;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+}
+.clue{
+    display: flex;
+    align-items: center;
+    padding-right: 13px;
+    padding-left: 14px;
+    height: 46px;
+}
+.otherbox{
+    padding-right: 10px;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+.cam{
+    padding: 0px 8px;
+}
+.textbox{
+    flex-grow: 1;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+.center{
+    padding: 18px 0px 0px;
+    height: 70px;
+}
+.center2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Googlesearch{
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    margin: 11px 4px;
+    padding: 0 16px;
+    line-height: 27px;
+    height: 36px;
+    min-width: 54px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    font-family: Arial, Apple SD Gothic Neo, sans-serif;
+
+}
+.Lucky{
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-family: Arial, Apple SD Gothic Neo, sans-serif;
+    font-size: 14px;
+    margin: 11px 4px;
+    padding: 0 16px;
+    line-height: 27px;
+    height: 36px;
+    min-width: 54px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+}
+html, body{
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    margin: 0;
+    flex-grow: 1;
+}
+.Null{
+    display: flex;
+    flex-grow: 1;
+}
+.korea{
+    background-color: #f2f2f2;
+    padding: 15px 30px;
+    border-bottom: 1px solid #dadce0;
+    font-size: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.bot{
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+.gwango{
+    padding: 15px;
+    white-space: nowrap;
+}
+.one{
+    padding: 15px;
+    white-space: nowrap;
+}
+.personal{
+    padding: 15px;
+    white-space: nowrap;
+}
+.business{
+    padding: 15px;
+    white-space: nowrap;
+}
+.set{
+    padding: 15px;
+    white-space: nowrap;
+}
+.yak{
+    padding: 15px;
+    white-space: nowrap;
+}
+.bot1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.bot2{
+    display: flex;
+    justify-content: space-evenly;
+
+}

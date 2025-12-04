@@ -1,0 +1,47 @@
+#cont{
+    padding: 25px;
+}
+#grid{
+    display: grid;
+    grid-template-columns: 150px 1fr;
+}
+body{
+    margin: 0;
+    font-style: unset;
+}
+h1{
+    text-align: center;
+    font-size: 45px;
+    padding-bottom : 30px;
+    padding-top: 30px;
+    border-bottom: 2px black solid;   
+    margin: 0;
+}
+ol{
+    font-size: 20px;
+    border-right: 2px black solid;
+    width: 100px;
+    margin: 0;
+    padding-top: 20px;
+    padding-bottom: 1000px;
+    padding-left: 33px;
+}
+@media(max-width : 800px){
+    #grid{
+        display: block;
+    }
+    #grid ol{
+        border-right: none;
+    }
+    h1{
+        border-bottom: none;
+    }
+}
+a{
+    color: rgb(0, 78, 40);
+    text-decoration: none;
+}
+h1{
+    color: rgb(10, 171, 58);
+    text-align: center;
+}
